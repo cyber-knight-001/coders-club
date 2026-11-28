@@ -1,6 +1,6 @@
 export function Hero(): string {
   return `
-    <section class="relative overflow-hidden bg-slate-950">
+    <section class="relative overflow-hidden bg-slate-900">
 
       <div class="mx-auto grid max-w-7xl items-center gap-12 px-6 py-24 md:grid-cols-2 md:py-32">
 
